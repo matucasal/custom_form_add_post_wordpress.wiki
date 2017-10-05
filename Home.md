@@ -9,9 +9,6 @@ Crear un form para wordpress
 4) Dentro del functions.php que se encuentra en el directorio raíz, agregar un método 'add_custom_script()' con los correspondientes js que se usen. Luego agregar el método con el método add_custo_scripts add_action( 'wp_enqueue_scripts', 'add_custom_script' );
 
 
-
-
-`
         function add_custom_script() {
         /*
         wp_register_script( 'FormValidation', '//cdnjs.cloudflare.com/ajax/libs/jquery-form-validator/2.3.26/jquery.form-validator.min.js', array(), false, true );
@@ -31,4 +28,3 @@ Crear un form para wordpress
     	wp_enqueue_script('jquery-validation-plugin');
         
         } 
-`
