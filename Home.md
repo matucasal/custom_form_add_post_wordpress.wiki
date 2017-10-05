@@ -10,8 +10,9 @@ Crear un form para wordpress
 
 
 
+
 `
-    function add_custom_script() {
+        function add_custom_script() {
         /*
         wp_register_script( 'FormValidation', '//cdnjs.cloudflare.com/ajax/libs/jquery-form-validator/2.3.26/jquery.form-validator.min.js', array(), false, true );
     	wp_enqueue_script ( 'FormValidation' );*/
@@ -29,5 +30,5 @@ Crear un form para wordpress
     	wp_register_script('jquery-validation-plugin', 'https://ajax.aspnetcdn.com/ajax/jquery.validate/1.11.1/jquery.validate.min.js', array('google-hosted-jquery'));
     	wp_enqueue_script('jquery-validation-plugin');
         
-    } 
+        } 
 `
