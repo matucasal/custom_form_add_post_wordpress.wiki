@@ -27,3 +27,5 @@ Crear un form para wordpress
         	wp_enqueue_script('jquery-validation-plugin');
         
         } 
+
+5) Crear una página y en plantilla elegir add_post_form. Este nombre hay que comentarlo en las primeras líneas del archivo addpost_form.php
