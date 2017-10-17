@@ -1,0 +1,1 @@
+1) Check http://wp-events-plugin.com/tutorials/create-a-custom-events-admin-page/
